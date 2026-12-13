@@ -2,3 +2,7 @@ So you finally made it here...
 
 Write a few lines about yourself below and commit it :3
 
+<<<<<<< HEAD
+=======
+Hi my name is ameya !
+>>>>>>> 32f78205bcf4770a7a0153a8378f63ae545d2370
